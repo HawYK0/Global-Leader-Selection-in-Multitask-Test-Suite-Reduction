@@ -1,0 +1,11 @@
+Task,Metric,ImanDavenportP,"MeanRanks [SF, RW, AR, MC, RND, REINF]"
+POD2.txt,AUC (rank 1 = highest),2.61E-42,3.43 4.17 6.00 3.37 3.03 1.00
+POD2.txt,tau (rank 1 = earliest),0.071,3.40 3.37 2.73 3.55 3.75 4.20
+TCR1.txt,AUC (rank 1 = highest),5.12E-41,3.30 4.27 5.97 3.37 3.07 1.03
+TCR1.txt,tau (rank 1 = earliest),0.012,2.60 3.70 3.80 4.03 2.97 3.90
+CO1.txt,AUC (rank 1 = highest),7.24E-49,3.23 4.53 6.00 3.30 2.93 1.00
+CO1.txt,tau (rank 1 = earliest),0.007,3.23 3.90 2.88 3.00 3.52 4.47
+SC21.txt,AUC (rank 1 = highest),4.01E-31,3.17 4.40 5.87 3.23 2.93 1.40
+SC21.txt,tau (rank 1 = earliest),4.16E-10,2.60 3.63 3.77 2.27 3.55 5.18
+SC26.txt,AUC (rank 1 = highest),4.74E-10,2.83 3.93 2.60 2.60 3.83 5.20
+SC26.txt,tau (rank 1 = earliest),2.27E-16,3.90 2.63 2.28 3.65 2.87 5.67
