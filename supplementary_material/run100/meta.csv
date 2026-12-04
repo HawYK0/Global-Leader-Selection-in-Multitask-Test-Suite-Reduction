@@ -1,0 +1,14 @@
+key,value
+population,50
+iterations,100
+runs,30
+monte_carlo_samples,20
+initial_rmp,0.3
+adaptive_rmp,true
+per_individual_params,true
+base_seed,20260101
+rso_R_range,1.0-5.0
+rso_gate,1.0
+rso_copy_prob,0.5
+methods,scalar|roulette|average_rank|mc|random|reinforcement|per_task_leader|no_xmating
+tasks,POD2.txt(tests=1467;reqs=1237)|TCR1.txt(tests=3399;reqs=2000)|CO1.txt(tests=1000;reqs=500)|SC21.txt(tests=5000;reqs=3000)|SC26.txt(tests=8000;reqs=4600)|
