@@ -1,0 +1,16 @@
+Setting,Task,Contrast,dPTSR(pp),A12,rawP,HolmP(3)
+default,POD2.txt,REINF vs SF,0.670,1.00,1.90E-06,4.90E-06
+default,POD2.txt,PTL vs SF,0.961,1.00,1.63E-06,4.90E-06
+default,POD2.txt,NXM vs SF,0.073,0.60,0.173,0.173
+default,TCR1.txt,REINF vs SF,0.189,0.91,4.98E-06,9.97E-06
+default,TCR1.txt,PTL vs SF,0.442,1.00,1.72E-06,5.17E-06
+default,TCR1.txt,NXM vs SF,-0.018,0.44,0.576,0.576
+default,CO1.txt,REINF vs SF,0.543,0.97,2.46E-06,4.93E-06
+default,CO1.txt,PTL vs SF,0.917,1.00,1.59E-06,4.78E-06
+default,CO1.txt,NXM vs SF,0.023,0.53,0.659,0.659
+default,SC21.txt,REINF vs SF,0.159,0.84,1.05E-04,2.10E-04
+default,SC21.txt,PTL vs SF,0.297,0.97,2.12E-06,6.36E-06
+default,SC21.txt,NXM vs SF,0.003,0.51,0.949,0.949
+default,SC26.txt,REINF vs SF,0.052,0.67,0.010,0.031
+default,SC26.txt,PTL vs SF,0.048,0.65,0.048,0.095
+default,SC26.txt,NXM vs SF,0.026,0.58,0.238,0.238

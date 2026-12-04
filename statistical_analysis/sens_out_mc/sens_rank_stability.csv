@@ -1,0 +1,2 @@
+Setting,overallRank_SF,overallRank_RW,overallRank_AR,overallRank_MC,overallRank_RND,overallRank_REINF,BestRule,WorstRule,KendallTau_vsDefault_overall,TasksWithSignificantFriedman,tau_POD2.txt,tau_TCR1.txt,tau_CO1.txt,tau_SC21.txt,tau_SC26.txt
+default,3.33,4.10,5.48,3.10,3.51,1.47,REINF,AR,1.00,5/5,1.00,1.00,1.00,1.00,1.00
